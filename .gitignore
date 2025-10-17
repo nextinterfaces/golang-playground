@@ -1,0 +1,106 @@
+# ==========================
+# macOS System Files
+# ==========================
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
+
+# Files that might appear in external disks
+.VolumeIcon.icns
+
+# macOS directory metadata
+*.icloud
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+
+# ==========================
+# Editors / IDEs
+# ==========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==========================
+# Node.js / npm
+# ==========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+pnpm-lock.yaml
+# Optional: keep lockfile
+# !package-lock.json
+
+# ==========================
+# TypeScript
+# ==========================
+*.tsbuildinfo
+dist/
+build/
+out/
+coverage/
+*.log
+
+# ==========================
+# Go (Golang)
+# ==========================
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+
+# Build outputs
+*.out
+*.o
+bin/
+vendor/
+*.modcache
+go.work
+go.work.sum
+
+# Go coverage
+*.cover
+*.coverprofile
+
+# ==========================
+# Environment & Secrets
+# ==========================
+.env
+.env.*
+*.key
+*.pem
+*.crt
+*.cert
+*.p12
+*.pfx
+
+# ==========================
+# Logs & Temp
+# ==========================
+logs/
+*.log
+tmp/
+temp/
+*.tmp
+
+# ==========================
+# Miscellaneous
+# ==========================
+.cache/
+*.bak
+*.old
+
